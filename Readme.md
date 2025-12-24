@@ -1,0 +1,1 @@
+watchfiles --filter python "python next.py"
